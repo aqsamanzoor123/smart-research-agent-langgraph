@@ -1,0 +1,5 @@
+agent_memory.sqlite
+notes.json
+.env
+.ipynb_checkpoints/
+__pycache__/
